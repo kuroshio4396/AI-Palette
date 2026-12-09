@@ -1,0 +1,21 @@
+# Local API memory and interrupted writes
+api-settings.bin
+api-settings.bin.*
+test-api-*.bin
+test-api-*.bin.*
+.env
+.env.*
+*.pfx
+*.key
+*.pem
+# Build/test products and private working copies
+[Bb]in/
+[Oo]bj/
+dist/
+Previews/
+_ui_backup*/
+*.exe
+*.zip
+*.user
+*.log
+.vs/
