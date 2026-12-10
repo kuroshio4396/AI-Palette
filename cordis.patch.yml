@@ -1,0 +1,4 @@
+- insert:
+    - id: ai-palette
+      name: dsh-ai-palette
+      config: {}

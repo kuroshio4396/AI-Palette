@@ -1,0 +1,14 @@
+{
+  "name": "dsh-ai-palette",
+  "version": "1.0.0",
+  "description": "DSH 工作区的中国与日本传统色调色盘",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./client": "./client.js", "./package.json": "./package.json" },
+  "engines": { "dsh": ">=0.2.1-rc.2", "node": ">=24.5" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "platform": "web", "inject": ["@deepseek-ai/dsh-client-runtime", "@deepseek-ai/dsh-client-ui-workspace"] }
+  },
+  "scripts": { "test": "node --test test/*.test.mjs" }
+}
