@@ -1,5 +1,11 @@
 ﻿# AI调色盘
 
+## 选择版本
+
+- **Windows 独立版 · 解压后运行 EXE** —— 源码：[main 分支](https://github.com/kuroshio4396/AI-Palette/tree/main) · 下载：[AI-Palette-Windows.zip v1.0.0](https://github.com/kuroshio4396/AI-Palette/releases/download/v1.0.0/AI-Palette-Windows.zip)
+- **DSH 插件版 · 安装后从 DSH 侧栏打开** —— 源码：[dsh 分支](https://github.com/kuroshio4396/AI-Palette/tree/dsh) · 下载：[AI-Palette-DSH-Windows.zip dsh-v1.0.0](https://github.com/kuroshio4396/AI-Palette/releases/download/dsh-v1.0.0/AI-Palette-DSH-Windows.zip)
+
+
 双击交付目录中的 **AI调色盘.exe**。客户端使用 Windows WPF 和 .NET Framework 4.8，色库、布局和五套主题均内嵌到 EXE，可离线使用。
 
 ## 选色
