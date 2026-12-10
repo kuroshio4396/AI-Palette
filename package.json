@@ -1,6 +1,6 @@
 {
   "name": "dsh-ai-palette",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DSH 工作区的中国与日本传统色调色盘",
   "type": "module",
   "main": "index.js",
