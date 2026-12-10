@@ -12,7 +12,18 @@
 
 ## 安装
 
-在 Windows 上双击 **install.cmd**，或在插件目录运行 `node install.mjs`。默认安装到 F:\大肥鱼桌面版，登记在 DSH 的 desktop profile。支持 `--app` 和 `--profile` 指定目录，`--check` 验证文件和注册状态。安装完成后启动 DSH；安装时已打开则完全退出并重新打开。安装器保留原有 bundle 并备份 profile 清单。同版本重复安装只校验；已有不同版本时先备份并移开该插件目录。
+在 Windows 上双击 **install.cmd**，或在插件目录运行 `node install.mjs`。默认安装到 `F:\大肥鱼桌面版`，登记在 DSH 的 desktop profile。其他安装位置用 `--app "实际的 DSH 安装目录"`，profile 不在默认位置时再加 `--profile "实际的 profile 目录"`；`--check` 只校验文件和注册状态，不做改动。安装完成后启动 DSH；安装时已打开则完全退出并重新打开。
+
+`install.cmd` 优先使用 PATH 中的 `node.exe`；PATH 中找不到 Node 时，改为在 `F:\` 盘各目录里查找 DSH 自带的 `resources\runtime\primary-runtime\dependencies\node\bin\node.exe` 来执行安装。
+
+**升级旧版本**：安装器不会自动移开旧插件目录。目标目录已有不同文件时会报「目标目录已有不同文件，未覆盖」并退出；只移开旧目录同样会失败，因为 desktop profile 里还留着指向旧位置的目录联接。可行步骤：
+
+1. 完全退出 DSH。
+2. 备份并移开旧插件目录（默认 `F:\大肥鱼桌面版\plugins\dsh-ai-palette`）。
+3. 仅移除失效联接 `…\profiles\desktop\node_modules\dsh-ai-palette`。
+4. 再运行安装器（双击 `install.cmd`，或 `node install.mjs --app "…"`）。
+
+同版本重复安装只校验；改写 profile 清单前会备份 `package.json`，并保留原有 bundle。
 
 ## 开发
 
